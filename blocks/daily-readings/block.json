@@ -1,0 +1,58 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "swbvp/daily-readings",
+	"version": "1.0.0",
+	"title": "Today's Bible Readings",
+	"category": "text",
+	"icon": "calendar-alt",
+	"description": "Today's Daily Office readings from the Book of Common Prayer (1979), linked to the Stilling Waves Bible, with optional full text.",
+	"keywords": [
+		"lectionary",
+		"daily office",
+		"readings",
+		"bible"
+	],
+	"textdomain": "stilling-waves-bible-verse-previews",
+	"attributes": {
+		"office": {
+			"type": "string",
+			"enum": [
+				"both",
+				"morning",
+				"evening"
+			],
+			"default": "both"
+		},
+		"show": {
+			"type": "string",
+			"enum": [
+				"refs",
+				"text"
+			],
+			"default": "refs"
+		},
+		"headingLevel": {
+			"type": "integer",
+			"enum": [
+				2,
+				3,
+				4
+			],
+			"default": 2
+		}
+	},
+	"supports": {
+		"html": false,
+		"align": [
+			"wide",
+			"full"
+		],
+		"anchor": true,
+		"spacing": {
+			"margin": true,
+			"padding": true
+		}
+	},
+	"editorScript": "file:./index.js"
+}

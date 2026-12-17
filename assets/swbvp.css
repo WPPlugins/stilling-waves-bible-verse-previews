@@ -1,0 +1,330 @@
+/* Bible Verse Previews: scoped styles (every selector starts with .swbvp-). */
+.swbvp-icon {
+	display: inline-block;
+	width: 0.85em;
+	height: 0.85em;
+	margin-inline-start: 0.2em;
+	vertical-align: -0.08em;
+}
+.swbvp-sr {
+	position: absolute !important;
+	width: 1px;
+	height: 1px;
+	margin: -1px;
+	padding: 0;
+	overflow: hidden;
+	clip: rect(0, 0, 0, 0);
+	white-space: nowrap;
+	border: 0;
+}
+
+/* The preview. Head and foot stay in view; only the verses scroll. */
+.swbvp-tip {
+	--swbvp-bg: #fffdf9;
+	--swbvp-fg: #2a2622;
+	--swbvp-muted: #6a6158;
+	--swbvp-accent: #2f5d62;
+	--swbvp-line: rgba(42, 38, 34, 0.14);
+	--swbvp-size: 1rem;
+	position: fixed;
+	z-index: 100000;
+	box-sizing: border-box;
+	display: flex;
+	flex-direction: column;
+	width: max-content;
+	max-width: min(24rem, calc(100vw - 16px));
+	max-height: min(70vh, 30rem);
+	overflow: hidden;
+	overscroll-behavior: contain;
+	margin: 0;
+	padding: 0.75em 1em 0.25em;
+	color: var(--swbvp-fg);
+	background: var(--swbvp-bg);
+	border: 1px solid var(--swbvp-line);
+	border-radius: 10px;
+	box-shadow: 0 10px 30px rgba(0, 0, 0, 0.18), 0 2px 6px rgba(0, 0, 0, 0.08);
+	font: normal var(--swbvp-size)/1.55 Georgia, "Times New Roman", serif;
+	letter-spacing: normal;
+	text-align: start;
+	text-transform: none;
+	opacity: 0;
+	transform: translateY(2px);
+	transition: opacity 0.12s ease, transform 0.12s ease;
+}
+.swbvp-tip[hidden] {
+	display: none;
+}
+.swbvp-tip.swbvp-loading {
+	min-height: 10em;
+}
+.swbvp-tip:focus,
+.swbvp-tip__text:focus {
+	outline: 2px solid var(--swbvp-accent);
+	outline-offset: 2px;
+}
+.swbvp-tip:focus:not(:focus-visible),
+.swbvp-tip__text:focus:not(:focus-visible) {
+	outline: none;
+}
+.swbvp-tip.swbvp-on {
+	opacity: 1;
+	transform: none;
+}
+.swbvp-tip *,
+.swbvp-tip *::before,
+.swbvp-tip *::after {
+	box-sizing: border-box;
+}
+.swbvp-tip__head,
+.swbvp-tip__foot,
+.swbvp-tip__notice {
+	flex: none;
+}
+.swbvp-tip__head {
+	display: flex;
+	align-items: center;
+	gap: 0.5em;
+	min-height: 1.75rem;
+	margin: 0 0 0.35em;
+	font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+	font-size: 0.9rem;
+}
+.swbvp-tip__ref {
+	font-weight: 600;
+}
+.swbvp-tip__tr {
+	color: var(--swbvp-muted);
+	font-size: 0.8rem;
+	letter-spacing: 0.04em;
+}
+.swbvp-tip__close {
+	flex: none;
+	min-width: 44px;
+	min-height: 44px;
+	margin: -0.6em -0.8em -0.6em auto;
+	padding: 0;
+	color: inherit;
+	background: transparent;
+	border: 0;
+	border-radius: 8px;
+	font-size: 1.5rem;
+	line-height: 1;
+	cursor: pointer;
+}
+.swbvp-tip__close:focus-visible,
+.swbvp-tip__link:focus-visible {
+	outline: 2px solid var(--swbvp-accent);
+	outline-offset: 2px;
+}
+.swbvp-tip__text,
+.swbvp-tip__msg {
+	flex: 1 1 auto;
+	min-height: 0;
+	margin: 0;
+	overflow: auto;
+	overscroll-behavior: contain;
+}
+.swbvp-tip__text {
+	min-height: 4.5em; /* Scripture always shows, whatever else has to give way. */
+}
+.swbvp-tip__msg {
+	color: var(--swbvp-muted);
+	font-style: italic;
+}
+.swbvp-tip__vn,
+.swbvp-passage .swbvp-vn,
+.swbvp-readings__text .swbvp-vn {
+	margin-inline-end: 0.15em;
+	font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+	font-size: 0.7em;
+	font-weight: 600;
+	line-height: 0;
+	vertical-align: super;
+}
+.swbvp-tip__vn {
+	color: var(--swbvp-muted);
+}
+.swbvp-tip__foot {
+	margin: 0.5em 0 0;
+	border-top: 1px solid var(--swbvp-line);
+	font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+	font-size: 0.9rem;
+}
+.swbvp-tip .swbvp-tip__link {
+	display: inline-flex;
+	align-items: center;
+	min-height: 44px;
+	margin-inline-start: -0.25em;
+	padding: 0 0.25em;
+	color: var(--swbvp-accent);
+	font-weight: 600;
+	text-decoration: underline;
+	text-underline-offset: 0.15em;
+}
+.swbvp-tip__notice {
+	margin: 0 0 0.5em;
+	color: var(--swbvp-muted);
+	font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+	font-size: 0.8125rem;
+	line-height: 1.4;
+}
+/* Not enough room: the notice line goes and the chrome tightens, so the verses keep their space. */
+.swbvp-tip.swbvp-compact .swbvp-tip__notice {
+	display: none;
+}
+.swbvp-tip.swbvp-compact .swbvp-tip__head {
+	min-height: 0;
+	margin-bottom: 0.15em;
+}
+.swbvp-tip.swbvp-compact .swbvp-tip__foot {
+	margin-top: 0.25em;
+}
+.swbvp-tip.swbvp-compact .swbvp-tip__link {
+	min-height: 36px;
+}
+/* Short screens, tap mode: a bottom sheet. */
+.swbvp-tip.swbvp-sheet {
+	top: auto;
+	right: 8px;
+	bottom: 0;
+	left: 8px;
+	width: auto;
+	max-width: none;
+	max-height: 85vh;
+	border-radius: 12px 12px 0 0;
+	transform: none;
+}
+
+.swbvp-tip.swbvp-dark {
+	--swbvp-bg: #1f1c19;
+	--swbvp-fg: #ece6dc;
+	--swbvp-muted: #b4aa9b;
+	--swbvp-accent: #8cc4c9;
+	--swbvp-line: rgba(236, 230, 220, 0.18);
+}
+.swbvp-tip.swbvp-theme {
+	--swbvp-bg: var(--wp--preset--color--base, #fff);
+	--swbvp-fg: var(--wp--preset--color--contrast, #1e1e1e);
+	--swbvp-muted: var(--swbvp-fg);
+	--swbvp-accent: var(--wp--preset--color--primary, currentColor);
+	font-family: inherit;
+}
+@supports (color: color-mix(in srgb, red, blue)) {
+	.swbvp-tip.swbvp-theme {
+		--swbvp-muted: color-mix(in srgb, var(--swbvp-fg) 80%, var(--swbvp-bg));
+	}
+}
+.swbvp-tip.swbvp-theme .swbvp-tip__head,
+.swbvp-tip.swbvp-theme .swbvp-tip__foot,
+.swbvp-tip.swbvp-theme .swbvp-tip__notice {
+	font-family: inherit;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.swbvp-tip {
+		transform: none;
+		transition: none;
+	}
+}
+
+/* [swbvp_passage] and the Bible Passage block. */
+.swbvp-passage {
+	margin: 1.5em 0;
+}
+.swbvp-passage .swbvp-passage__text {
+	margin: 0;
+	padding-inline-start: 1em;
+	border-inline-start: 3px solid rgba(128, 128, 128, 0.45);
+}
+@supports (color: color-mix(in srgb, red, blue)) {
+	.swbvp-passage .swbvp-passage__text {
+		border-inline-start-color: color-mix(in srgb, currentColor 30%, transparent);
+	}
+}
+.swbvp-passage__ref {
+	margin-top: 0.5em;
+	font-size: 0.9em;
+}
+.swbvp-passage__notice,
+.swbvp-kjv-notice {
+	font-size: 0.8125rem;
+}
+.swbvp-kjv-notice {
+	max-width: 60em;
+	margin: 1em auto;
+	padding: 0 16px;
+	text-align: center;
+}
+
+/* Today's readings. */
+.swbvp-readings {
+	margin: 1.5em 0;
+}
+.swbvp-readings__day {
+	margin: 0 0 0.15em;
+	font-size: 1.25em;
+	font-weight: 600;
+	line-height: 1.3;
+}
+.swbvp-readings__date,
+.swbvp-readings__holy,
+.swbvp-readings__eve {
+	margin: 0 0 0.6em;
+	font-size: 0.9em;
+}
+.swbvp-readings__holy,
+.swbvp-readings__eve {
+	font-style: italic;
+}
+.swbvp-readings__office {
+	margin: 0 0 0.9em;
+}
+.swbvp-readings__title {
+	margin: 0 0 0.3em;
+	font-size: 1.05em;
+	font-weight: 600;
+}
+.swbvp-readings__list {
+	margin: 0;
+	padding-inline-start: 1.2em;
+}
+.swbvp-readings__list li {
+	margin: 0;
+	padding: 0.1em 0;
+}
+.swbvp-readings__kind {
+	font-weight: 600;
+}
+.swbvp-readings__apoc,
+.swbvp-readings__or,
+.swbvp-readings__lnote {
+	font-size: 0.9em;
+	font-style: italic;
+}
+.swbvp-readings__text {
+	margin: 0;
+}
+.swbvp-readings__text summary {
+	display: list-item;
+	box-sizing: border-box;
+	min-height: 44px;
+	padding: 0.35em 0;
+	cursor: pointer;
+	font-size: 0.9em;
+	line-height: 1.5;
+}
+.swbvp-readings__text .swbvp-hide,
+.swbvp-readings__text[open] .swbvp-show {
+	display: none;
+}
+.swbvp-readings__text[open] .swbvp-hide {
+	display: inline;
+}
+.swbvp-readings__text p {
+	margin: 0 0 0.6em;
+}
+.swbvp-readings__note,
+.swbvp-readings__credit {
+	margin: 0.4em 0 0;
+	font-size: 0.85em;
+}

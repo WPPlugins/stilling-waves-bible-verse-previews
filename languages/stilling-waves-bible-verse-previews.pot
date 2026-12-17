@@ -1,0 +1,629 @@
+# Copyright (C) 2026 Stilling Waves Press
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Stilling Waves Bible Verse Previews 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/stilling-waves-bible-verse-previews\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-10T16:10:25+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.11.0\n"
+"X-Domain: stilling-waves-bible-verse-previews\n"
+
+#. Plugin Name of the plugin
+#: bible-verse-previews.php
+msgid "Stilling Waves Bible Verse Previews"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: bible-verse-previews.php
+msgid "https://stillingwaves.com/bible-verse-previews/"
+msgstr ""
+
+#. Description of the plugin
+#: bible-verse-previews.php
+msgid "Bible verse tooltips served from your own site: references such as John 3:16, Ps 23 or 1 Cor. 13:4-7 link to the free Stilling Waves Bible, with a preview of the verses. Plus today's Daily Office lectionary readings. No external scripts, no tracking, no cookies."
+msgstr ""
+
+#. Author of the plugin
+#: bible-verse-previews.php
+msgid "Stilling Waves Press"
+msgstr ""
+
+#. Author URI of the plugin
+#: bible-verse-previews.php
+msgid "https://stillingwaves.com/"
+msgstr ""
+
+#: includes/class-swbvp-plugin.php:67
+msgid "Scripture quotations from The Authorized (King James) Version. Rights in the Authorized Version in the United Kingdom are vested in the Crown. Reproduced by permission of the Crown's patentee, Cambridge University Press."
+msgstr ""
+
+#: includes/class-swbvp-plugin.php:77
+msgid "KJV: rights in the UK vested in the Crown; reproduced by permission of Cambridge University Press."
+msgstr ""
+
+#: includes/class-swbvp-plugin.php:108
+#: includes/class-swbvp-plugin.php:771
+#: includes/class-swbvp-settings.php:254
+#: includes/class-swbvp-settings.php:255
+#: includes/class-swbvp-settings.php:350
+msgid "Bible Verse Previews"
+msgstr ""
+
+#: includes/class-swbvp-plugin.php:109
+msgid "Suggested text (edit it to suit your site):"
+msgstr ""
+
+#: includes/class-swbvp-plugin.php:110
+msgid "Bible references on this site link to the Stilling Waves Bible at stillingwaves.com. The verse previews shown when you point at or tap a reference come from this website itself; no data is sent to anyone else and no cookies are set for them. If you click a reference you leave this site for stillingwaves.com, whose own privacy policy then applies: https://stillingwaves.com/privacy/"
+msgstr ""
+
+#: includes/class-swbvp-plugin.php:134
+msgid "Bible Verse Previews is active."
+msgstr ""
+
+#: includes/class-swbvp-plugin.php:135
+msgid "Bible references in your posts and pages now link to the free Stilling Waves Bible (stillingwaves.com/bible/), and show a verse preview that comes from your own site."
+msgstr ""
+
+#: includes/class-swbvp-plugin.php:136
+msgid "Review the settings"
+msgstr ""
+
+#: includes/class-swbvp-plugin.php:137
+msgid "OK, hide this notice"
+msgstr ""
+
+#: includes/class-swbvp-plugin.php:189
+#: includes/class-swbvp-plugin.php:217
+#: includes/class-swbvp-plugin.php:540
+msgid "(opens in a new tab)"
+msgstr ""
+
+#: includes/class-swbvp-plugin.php:534
+msgid "Read in the Stilling Waves Bible"
+msgstr ""
+
+#: includes/class-swbvp-plugin.php:535
+msgid "Read more in the Stilling Waves Bible"
+msgstr ""
+
+#: includes/class-swbvp-plugin.php:536
+msgid "Close preview"
+msgstr ""
+
+#: includes/class-swbvp-plugin.php:537
+msgid "Loading…"
+msgstr ""
+
+#: includes/class-swbvp-plugin.php:538
+msgid "The preview could not be loaded. The link still opens the passage."
+msgstr ""
+
+#: includes/class-swbvp-plugin.php:539
+msgid "There is no text at this verse number in this translation."
+msgstr ""
+
+#: includes/class-swbvp-plugin.php:541
+msgid "Verse preview"
+msgstr ""
+
+#: includes/class-swbvp-plugin.php:542
+msgid "Verses (scrollable)"
+msgstr ""
+
+#: includes/class-swbvp-plugin.php:610
+msgid "No such passage."
+msgstr ""
+
+#: includes/class-swbvp-plugin.php:729
+msgid "Read in context"
+msgstr ""
+
+#: includes/class-swbvp-plugin.php:785
+msgid "Do not link Bible references on this page"
+msgstr ""
+
+#: includes/class-swbvp-readings-widget.php:23
+msgid "Today's Bible readings"
+msgstr ""
+
+#: includes/class-swbvp-readings-widget.php:25
+msgid "The Daily Office readings for today (Book of Common Prayer, 1979), linked to the Stilling Waves Bible."
+msgstr ""
+
+#: includes/class-swbvp-readings-widget.php:38
+#: includes/class-swbvp-readings-widget.php:65
+msgid "Today's readings"
+msgstr ""
+
+#: includes/class-swbvp-readings-widget.php:70
+msgid "Title:"
+msgstr ""
+
+#: includes/class-swbvp-readings-widget.php:74
+msgid "Show:"
+msgstr ""
+
+#: includes/class-swbvp-readings-widget.php:76
+#: blocks/daily-readings/index.js:31
+msgid "Morning and Evening Prayer"
+msgstr ""
+
+#: includes/class-swbvp-readings-widget.php:77
+#: includes/class-swbvp-readings.php:180
+#: blocks/daily-readings/index.js:32
+msgid "Morning Prayer"
+msgstr ""
+
+#: includes/class-swbvp-readings-widget.php:78
+#: includes/class-swbvp-readings.php:181
+#: blocks/daily-readings/index.js:33
+msgid "Evening Prayer"
+msgstr ""
+
+#: includes/class-swbvp-readings-widget.php:83
+msgid "Include the full text of each reading (folded)"
+msgstr ""
+
+#. translators: %d: number of the Proper (week after Pentecost) in the Book of Common Prayer.
+#: includes/class-swbvp-readings.php:170
+msgid "Proper %d"
+msgstr ""
+
+#. translators: %s: the date the feast falls on, e.g. "25 March".
+#: includes/class-swbvp-readings.php:177
+msgid "Transferred from %s."
+msgstr ""
+
+#: includes/class-swbvp-readings.php:207
+msgid "Psalms in brackets are optional."
+msgstr ""
+
+#: includes/class-swbvp-readings.php:209
+msgid "Year One"
+msgstr ""
+
+#: includes/class-swbvp-readings.php:209
+msgid "Year Two"
+msgstr ""
+
+#. translators: 1: "Year One" or "Year Two", 2: translation abbreviation such as WEB.
+#: includes/class-swbvp-readings.php:211
+msgid "Daily Office Lectionary, The Book of Common Prayer (1979), %1$s. Scripture: %2$s."
+msgstr ""
+
+#: includes/class-swbvp-readings.php:262
+#: includes/class-swbvp-readings.php:299
+msgid "Psalm"
+msgid_plural "Psalms"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-swbvp-readings.php:263
+#: includes/class-swbvp-readings.php:349
+msgid "or"
+msgstr ""
+
+#: includes/class-swbvp-readings.php:322
+msgid "(optional)"
+msgstr ""
+
+#: includes/class-swbvp-readings.php:371
+msgid "(Apocrypha)"
+msgstr ""
+
+#: includes/class-swbvp-readings.php:407
+msgid "Show the text"
+msgstr ""
+
+#: includes/class-swbvp-readings.php:407
+msgid "Hide the text"
+msgstr ""
+
+#. translators: %s: contrast ratio such as 2.8:1
+#: includes/class-swbvp-settings.php:215
+msgid "The preview text and background colours are hard to read (contrast %s; at least 4.5:1 is recommended). Choose a darker text or a lighter background."
+msgstr ""
+
+#: includes/class-swbvp-settings.php:286
+msgid "Settings"
+msgstr ""
+
+#: includes/class-swbvp-settings.php:352
+msgid "Where the links go:"
+msgstr ""
+
+#: includes/class-swbvp-settings.php:353
+msgid "Bible references on your site link to the free Stilling Waves Bible at stillingwaves.com/bible/, run by Stilling Waves Press, who publish this plugin. That is what this plugin is for."
+msgstr ""
+
+#: includes/class-swbvp-settings.php:354
+msgid "The verse previews come from your own site (the Bible text is part of the plugin). Nothing is sent to stillingwaves.com or anywhere else unless a visitor clicks a link. No outside scripts, no cookies, no tracking."
+msgstr ""
+
+#: includes/class-swbvp-settings.php:355
+msgid "For example, John 3:16 links to:"
+msgstr ""
+
+#: includes/class-swbvp-settings.php:359
+msgid "How to use it"
+msgstr ""
+
+#: includes/class-swbvp-settings.php:361
+msgid "Nothing to do for links: references in your posts and pages are linked as they are shown. Your posts are never changed."
+msgstr ""
+
+#: includes/class-swbvp-settings.php:362
+msgid "Today's readings: in the editor, add the \"Today's Bible Readings\" block, or type"
+msgstr ""
+
+#: includes/class-swbvp-settings.php:362
+msgid "For a sidebar, use the \"Today's Bible readings\" widget."
+msgstr ""
+
+#: includes/class-swbvp-settings.php:363
+msgid "Print a whole passage: add the \"Bible Passage\" block, or type"
+msgstr ""
+
+#: includes/class-swbvp-settings.php:364
+msgid "Leave one passage alone: wrap it in"
+msgstr ""
+
+#: includes/class-swbvp-settings.php:364
+msgid "Leave a whole page alone: tick \"Do not link Bible references\" in its editor sidebar."
+msgstr ""
+
+#: includes/class-swbvp-settings.php:371
+msgid "Bible and previews"
+msgstr ""
+
+#: includes/class-swbvp-settings.php:374
+msgid "Translation"
+msgstr ""
+
+#: includes/class-swbvp-settings.php:386
+msgid "Previews, passages, readings and the links all use this translation. The World English Bible is a modern English translation, free to use everywhere."
+msgstr ""
+
+#: includes/class-swbvp-settings.php:391
+msgid "KJV acknowledgement (KJV only)"
+msgstr ""
+
+#: includes/class-swbvp-settings.php:393
+msgid "Under previews, passages and readings (recommended)"
+msgstr ""
+
+#: includes/class-swbvp-settings.php:394
+msgid "Once, in the site footer"
+msgstr ""
+
+#: includes/class-swbvp-settings.php:395
+msgid "Do not show"
+msgstr ""
+
+#: includes/class-swbvp-settings.php:400
+msgid "Only used with the King James Version. The KJV is free to use outside the United Kingdom. In the UK its rights belong to the Crown: Cambridge University Press allows up to 500 verses for liturgical and non-commercial educational use (not a whole book, under 25 per cent of the page) with this acknowledgement, so UK sites should keep it. UK sites that go beyond this, for example commercial sites or pages that are mostly Scripture, must obtain permission from Cambridge University Press (permissions@cambridge.org) or use the World English Bible."
+msgstr ""
+
+#: includes/class-swbvp-settings.php:404
+msgid "Previews"
+msgstr ""
+
+#: includes/class-swbvp-settings.php:405
+msgid "Show a verse preview when a visitor points at, tabs to or taps a reference"
+msgstr ""
+
+#: includes/class-swbvp-settings.php:408
+msgid "Preview style"
+msgstr ""
+
+#: includes/class-swbvp-settings.php:410
+msgid "Match my site (light or dark)"
+msgstr ""
+
+#: includes/class-swbvp-settings.php:411
+msgid "Always light"
+msgstr ""
+
+#: includes/class-swbvp-settings.php:412
+msgid "Always dark"
+msgstr ""
+
+#: includes/class-swbvp-settings.php:413
+msgid "Use my theme's fonts and colours"
+msgstr ""
+
+#: includes/class-swbvp-settings.php:416
+msgid "\"Use my theme's fonts and colours\" can look plain in themes that have no accent colour; links are still underlined."
+msgstr ""
+
+#: includes/class-swbvp-settings.php:418
+msgid "Preview text colour"
+msgstr ""
+
+#: includes/class-swbvp-settings.php:422
+msgid "Preview background colour"
+msgstr ""
+
+#: includes/class-swbvp-settings.php:425
+msgid "Leave both empty to use the colours chosen above. If you set them, the plugin works out the other preview colours from them and warns you if the text would be hard to read."
+msgstr ""
+
+#: includes/class-swbvp-settings.php:427
+msgid "Preview text size (px)"
+msgstr ""
+
+#: includes/class-swbvp-settings.php:429
+msgid "Leave empty for the visitor's normal text size (usually 16 px)."
+msgstr ""
+
+#: includes/class-swbvp-settings.php:434
+msgid "How links look"
+msgstr ""
+
+#: includes/class-swbvp-settings.php:437
+msgid "Link style"
+msgstr ""
+
+#: includes/class-swbvp-settings.php:440
+msgid "Dotted underline"
+msgstr ""
+
+#: includes/class-swbvp-settings.php:441
+msgid "Same as other links in my theme"
+msgstr ""
+
+#: includes/class-swbvp-settings.php:444
+msgid "Link colour (leave empty for your theme's link colour)"
+msgstr ""
+
+#: includes/class-swbvp-settings.php:450
+msgid "Opening links"
+msgstr ""
+
+#: includes/class-swbvp-settings.php:451
+msgid "Open links in a new tab"
+msgstr ""
+
+#: includes/class-swbvp-settings.php:452
+msgid "Show a small book icon after each reference"
+msgstr ""
+
+#: includes/class-swbvp-settings.php:457
+msgid "Where to add links (advanced)"
+msgstr ""
+
+#: includes/class-swbvp-settings.php:460
+msgid "Content types"
+msgstr ""
+
+#: includes/class-swbvp-settings.php:469
+msgid "Where to look"
+msgstr ""
+
+#: includes/class-swbvp-settings.php:470
+msgid "Post and page content"
+msgstr ""
+
+#: includes/class-swbvp-settings.php:471
+msgid "Excerpts"
+msgstr ""
+
+#: includes/class-swbvp-settings.php:472
+msgid "Text and block widgets"
+msgstr ""
+
+#: includes/class-swbvp-settings.php:473
+msgid "Category and tag descriptions"
+msgstr ""
+
+#: includes/class-swbvp-settings.php:474
+msgid "Comments"
+msgstr ""
+
+#: includes/class-swbvp-settings.php:474
+msgid "Off by default, because visitors write comments."
+msgstr ""
+
+#: includes/class-swbvp-settings.php:475
+msgid "bbPress topics and replies (if bbPress is active)"
+msgstr ""
+
+#: includes/class-swbvp-settings.php:476
+msgid "BuddyPress activity (if BuddyPress is active)"
+msgstr ""
+
+#: includes/class-swbvp-settings.php:479
+msgid "Do not link inside"
+msgstr ""
+
+#: includes/class-swbvp-settings.php:481
+msgid "Headings"
+msgstr ""
+
+#: includes/class-swbvp-settings.php:482
+msgid "Quotes"
+msgstr ""
+
+#: includes/class-swbvp-settings.php:483
+msgid "Bold text"
+msgstr ""
+
+#: includes/class-swbvp-settings.php:484
+msgid "Italic text"
+msgstr ""
+
+#: includes/class-swbvp-settings.php:485
+msgid "Lists"
+msgstr ""
+
+#: includes/class-swbvp-settings.php:486
+msgid "Tables"
+msgstr ""
+
+#: includes/class-swbvp-settings.php:487
+msgid "Citations"
+msgstr ""
+
+#: includes/class-swbvp-settings.php:488
+msgid "Image captions"
+msgstr ""
+
+#: includes/class-swbvp-settings.php:493
+msgid "Existing links, buttons, code and forms are always left alone. To leave one passage alone, wrap it in [swbvp_noverselink]...[/swbvp_noverselink] or give it the CSS class no-verse-link."
+msgstr ""
+
+#: includes/class-swbvp-settings.php:496
+msgid "Recognising references"
+msgstr ""
+
+#: includes/class-swbvp-settings.php:497
+msgid "Link whole chapters too (Psalm 23, Gen. 1)"
+msgstr ""
+
+#: includes/class-swbvp-settings.php:498
+msgid "Accept any capital letters (jn 3:16, JOHN 3:16)"
+msgstr ""
+
+#: includes/class-swbvp-settings.php:498
+msgid "May link a few ordinary words."
+msgstr ""
+
+#: includes/class-swbvp-settings.php:502
+msgid "Never link these phrases"
+msgstr ""
+
+#: includes/class-swbvp-settings.php:505
+msgid "One per line, for names that look like references, such as \"Acts 2 Church\" or \"Psalm 23 Ministries\"."
+msgstr ""
+
+#: includes/class-swbvp-settings.php:509
+msgid "Skip these posts or pages"
+msgstr ""
+
+#: includes/class-swbvp-settings.php:512
+msgid "ID numbers separated by commas. The ID is the number in the address when you edit a post (post=123). Each post and page also has a \"Do not link Bible references\" box."
+msgstr ""
+
+#: includes/class-swbvp-settings.php:516
+msgid "Link details"
+msgstr ""
+
+#: includes/class-swbvp-settings.php:517
+msgid "Ask search engines not to follow the links (rel=\"nofollow\", recommended)"
+msgstr ""
+
+#: includes/class-swbvp-settings.php:518
+msgid "Hide which page the visitor came from"
+msgstr ""
+
+#: includes/class-swbvp-settings.php:519
+msgid "Tell Stilling Waves which website sent the visitor"
+msgstr ""
+
+#: includes/class-swbvp-settings.php:519
+msgid "Adds your site's domain to the link (utm tags). No personal data. Off by default."
+msgstr ""
+
+#: includes/class-swbvp-settings.php:520
+msgid "Remember linked pages so they load faster (recommended)"
+msgstr ""
+
+#: includes/class-swbvp-settings.php:520
+msgid "Saving this page clears what was remembered."
+msgstr ""
+
+#: blocks/bible-passage/index.js:23
+msgid "Passage"
+msgstr ""
+
+#: blocks/bible-passage/index.js:25
+#: blocks/bible-passage/index.js:37
+msgid "Bible reference"
+msgstr ""
+
+#: blocks/bible-passage/index.js:26
+msgid "For example John 3:16-18, Psalm 23 or 1 Cor 13:4-7."
+msgstr ""
+
+#: blocks/daily-readings/index.js:24
+msgid "Readings"
+msgstr ""
+
+#: blocks/daily-readings/index.js:26
+msgid "Office"
+msgstr ""
+
+#: blocks/daily-readings/index.js:40
+msgid "Heading level of the day name"
+msgstr ""
+
+#: blocks/daily-readings/index.js:41
+msgid "Choose the level that fits the page: usually one below the page title."
+msgstr ""
+
+#: blocks/daily-readings/index.js:55
+msgid "Include the full text (folded)"
+msgstr ""
+
+#: blocks/bible-passage/block.json
+msgctxt "block title"
+msgid "Bible Passage"
+msgstr ""
+
+#: blocks/bible-passage/block.json
+msgctxt "block description"
+msgid "Prints a Bible passage in full (World English Bible), with its reference and a link to read it in context."
+msgstr ""
+
+#: blocks/bible-passage/block.json
+#: blocks/daily-readings/block.json
+msgctxt "block keyword"
+msgid "bible"
+msgstr ""
+
+#: blocks/bible-passage/block.json
+msgctxt "block keyword"
+msgid "scripture"
+msgstr ""
+
+#: blocks/bible-passage/block.json
+msgctxt "block keyword"
+msgid "verse"
+msgstr ""
+
+#: blocks/bible-passage/block.json
+msgctxt "block keyword"
+msgid "passage"
+msgstr ""
+
+#: blocks/daily-readings/block.json
+msgctxt "block title"
+msgid "Today's Bible Readings"
+msgstr ""
+
+#: blocks/daily-readings/block.json
+msgctxt "block description"
+msgid "Today's Daily Office readings from the Book of Common Prayer (1979), linked to the Stilling Waves Bible, with optional full text."
+msgstr ""
+
+#: blocks/daily-readings/block.json
+msgctxt "block keyword"
+msgid "lectionary"
+msgstr ""
+
+#: blocks/daily-readings/block.json
+msgctxt "block keyword"
+msgid "daily office"
+msgstr ""
+
+#: blocks/daily-readings/block.json
+msgctxt "block keyword"
+msgid "readings"
+msgstr ""

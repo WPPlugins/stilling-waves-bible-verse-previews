@@ -1,0 +1,35 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "swbvp/bible-passage",
+	"version": "1.0.0",
+	"title": "Bible Passage",
+	"category": "text",
+	"icon": "book-alt",
+	"description": "Prints a Bible passage in full (World English Bible), with its reference and a link to read it in context.",
+	"keywords": [
+		"bible",
+		"scripture",
+		"verse",
+		"passage"
+	],
+	"textdomain": "stilling-waves-bible-verse-previews",
+	"attributes": {
+		"ref": {
+			"type": "string",
+			"default": "John 3:16-18"
+		}
+	},
+	"supports": {
+		"html": false,
+		"align": [
+			"wide",
+			"full"
+		],
+		"anchor": true,
+		"spacing": {
+			"margin": true
+		}
+	},
+	"editorScript": "file:./index.js"
+}
